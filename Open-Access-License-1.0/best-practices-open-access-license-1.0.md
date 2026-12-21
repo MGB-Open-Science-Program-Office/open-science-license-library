@@ -1,4 +1,4 @@
-# MGB Open Access License 1.1 Best Practice Guide
+# MGB Open Access License 1.0 Best Practice Guide
 
 **Background**
 
@@ -6,7 +6,7 @@ Historically, the findings of academic research were published in scholarly jour
 
 Open access publishing was created as a direct response. Open access literature is defined as "digital, online, free of charge, and free of most copyright and licensing restrictions," and the Budapest Open Access Declaration's call for liberal licensing is widely recognized as the standard for making work truly open.
 
-Research outputs today are not only articles and datasets. They increasingly include research software and trained AI and machine learning models, some of them built on patient data and capable of influencing patient care. The MGB Open Access License 1.1 (MGBOA) was written for that full range: it lets researchers share their work freely for research while giving Mass General Brigham a clear path to authorize commercial use, hosted deployment, and clinical use.
+Research outputs today are not only articles and datasets. They increasingly include research software and trained AI and machine learning models, some of them built on patient data and capable of influencing patient care. The MGB Open Access License 1.0 (MGBOA) was written for that full range: it lets researchers share their work freely for research while giving Mass General Brigham a clear path to authorize commercial use, hosted deployment, and clinical use.
 
 **What MGBOA Is**
 
@@ -132,7 +132,7 @@ A Licensee who delivers a modification represents that (i) they have the legal r
 
 **Attribution and Traceability**
 
-Research AI from academic medical centers is widely reposted on GitHub, Hugging Face, and other repositories without notices anyone can find, so the institution that built it often cannot locate its own work. MGBOA 1.1 addresses this directly. Every distribution, including model weights shared on their own, must:
+Research AI from academic medical centers is widely reposted on GitHub, Hugging Face, and other repositories without notices anyone can find, so the institution that built it often cannot locate its own work. MGBOA 1.0 addresses this directly. Every distribution, including model weights shared on their own, must:
 
 •	be accompanied by the license;
 
@@ -190,7 +190,7 @@ Free service running a Derivative Model that has not been shared back	No, until 
 
 Users of a permitted hosted service must be bound by terms at least as protective as the license, including the Outputs rules. Those terms must expressly disclaim warranties and exclude liability on MGB's behalf, and carry the patient data and Clinical Use notices. MGB may require a hosted service to be suspended on 30 days' notice if it falls outside these conditions, creates a patient-privacy risk, or conflicts with training-data terms.
 
-Upstream Data Terms. Models are often trained on third-party datasets that carry their own use agreements. Licensees must comply with any of those terms that apply to downstream users, and where they are stricter than MGBOA 1.1, they govern. Release teams should list every training dataset's terms and required citations in the model card.
+Upstream Data Terms. Models are often trained on third-party datasets that carry their own use agreements. Licensees must comply with any of those terms that apply to downstream users, and where they are stricter than MGBOA 1.0, they govern. Release teams should list every training dataset's terms and required citations in the model card.
 
 **Restrictions and Risk Management**
 
@@ -210,22 +210,22 @@ Indemnification. A Licensee who uses the materials outside the Permitted Purpose
 
 Allocation of Responsibility. Each person or organization that uses, modifies, deploys, or distributes the materials, including MGB, is responsible for its own acts, including any Clinical Use. MGB takes no responsibility for anyone else's use.
 
-No Trademark or Name License. MGBOA 1.1 does not permit use of Mass General Brigham's names or marks, or those of its trustees, staff, or students, except for reasonable and customary description of the origin of the work and reproduction of the NOTICE file.
+No Trademark or Name License. MGBOA 1.0 does not permit use of Mass General Brigham's names or marks, or those of its trustees, staff, or students, except for reasonable and customary description of the origin of the work and reproduction of the NOTICE file.
 
-Included Data; Personal Information. Licensees may have independent obligations under laws and policies on personal data and protected health information, and MGBOA 1.1, including its sharing-back, hosting, and patent provisions, does not excuse them. Anyone contributing modifications that touch patient data or PHI-derived model weights should confirm de-identification is complete and authorized before delivery. Operators of hosted services should consider whether users may upload PHI and what agreements that would require.
+Included Data; Personal Information. Licensees may have independent obligations under laws and policies on personal data and protected health information, and MGBOA 1.0, including its sharing-back, hosting, and patent provisions, does not excuse them. Anyone contributing modifications that touch patient data or PHI-derived model weights should confirm de-identification is complete and authorized before delivery. Operators of hosted services should consider whether users may upload PHI and what agreements that would require.
 
 Termination. Rights end immediately for commercial use or Clinical Use the license does not permit. For any other breach, MGB gives written notice and the Licensee has 30 days to cure. Termination reaches only the data, materials, or Model the breach concerns, unless the breach concerns the license as a whole. After termination, a Model may still be used for up to 90 days where needed to complete care already under way or to move research participants safely to other care. The licenses to contributed modifications, the disclaimer, the liability limit, the indemnity, and the allocation of responsibility survive termination.
 
-**Applying MGBOA 1.1**
+**Applying MGBOA 1.0**
 
 Choose the license before release. Settle the license before the first public release. Changing terms afterward does not bind anyone who already received the work. MGB may publish later versions of MGBOA, but materials stay under the version they were released under unless MGB specifies otherwise.
 
-Require acceptance before download. On Hugging Face, turn on gated access so users must accept MGBOA 1.1 before downloading a Model. Use an equivalent click-through for GitHub releases and MGB-hosted downloads. Courts readily enforce terms a user actively accepts, and MGBOA depends on its contract terms more than an open source license does.
+Require acceptance before download. On Hugging Face, turn on gated access so users must accept MGBOA 1.0 before downloading a Model. Use an equivalent click-through for GitHub releases and MGB-hosted downloads. Courts readily enforce terms a user actively accepts, and MGBOA depends on its contract terms more than an open source license does.
 
 Release notice. Place this notice immediately after the copyright notice in the release's LICENSE file, and in its NOTICE file or model card:
 
 Copyright [YEAR] Mass General Brigham Incorporated.
-Licensed under the MGB Open Access License 1.1.
+Licensed under the MGB Open Access License 1.0.
 Non-commercial research use only. Not cleared for clinical use.
 Persistent identifier: [DOI]
 Commercial and clinical licensing: OpenScience@mgb.org
@@ -251,12 +251,12 @@ For each Model, include:
 
 3. Register a DOI (for example, through Zenodo) or another persistent identifier, and include it in the NOTICE file.
 
-4. Where a release mixes components under different licenses (for example, permissive infrastructure code with MGBOA 1.1 weights), give each component its own LICENSE file and list them in a top-level manifest.
+4. Where a release mixes components under different licenses (for example, permissive infrastructure code with MGBOA 1.0 weights), give each component its own LICENSE file and list them in a top-level manifest.
 
 5. Before release, confirm the training-data rights for every Model and record them with the release. Keep patient data and data restricted by data use agreements out of the release.
 
 6. Publish checksums for released weights, and periodically search GitHub and Hugging Face for the project's attribution text, identifier, and checksums.
 
    
-Questions about applying MGBOA 1.1, commercial or clinical licenses, or hosted services that fall outside the license should go to OpenScience@mgb.org.
+Questions about applying MGBOA 1.0, commercial or clinical licenses, or hosted services that fall outside the license should go to OpenScience@mgb.org.
 
